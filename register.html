@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DevLaunch | Register</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">DevLaunch</a>
+    </div>
+</nav>
+
+<!-- REGISTER SECTION -->
+<section class="auth-section">
+    <div class="container">
+        <div class="row auth-wrapper align-items-center">
+
+            <!-- LEFT INFO -->
+            <div class="col-md-6 d-none d-md-block">
+                <div class="auth-info">
+                    <h1>Join DevLaunch</h1>
+                    <p>
+                        Create your account and start building your
+                        tech career with confidence.
+                    </p>
+                </div>
+            </div>
+
+            <!-- RIGHT FORM -->
+            <div class="col-md-6">
+                <div class="card auth-card">
+                    <div class="card-body p-4">
+
+                        <h3 class="mb-1">Create Account</h3>
+                        <p class="text-muted mb-4">
+                            Register to get started with DevLaunch
+                        </p>
+
+                        <!-- 🔴 ONLY CHANGE: action -->
+                        <form action="index.html">
+
+                            <!-- NAME -->
+                            <div class="mb-3">
+                                <label class="form-label">Full Name</label>
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    placeholder="Your full name"
+                                    required
+                                >
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    placeholder="you@example.com"
+                                    required
+                                >
+                            </div>
+
+                            <!-- PASSWORD -->
+                            <div class="mb-3">
+                                <label class="form-label">Password</label>
+                                <div class="password-wrapper">
+                                    <input
+                                        type="password"
+                                        class="form-control"
+                                        placeholder="••••••••"
+                                        required
+                                    >
+                                    <span class="toggle-password">👁️</span>
+                                </div>
+                            </div>
+
+                            <!-- CONFIRM PASSWORD -->
+                            <div class="mb-3">
+                                <label class="form-label">Confirm Password</label>
+                                <div class="password-wrapper">
+                                    <input
+                                        type="password"
+                                        class="form-control"
+                                        placeholder="••••••••"
+                                        required
+                                    >
+                                    <span class="toggle-password">👁️</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">
+                                Register
+                            </button>
+
+                            <p class="text-center mt-3">
+                                Already have an account?
+                                <a href="index.html">Login</a>
+                            </p>
+
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
